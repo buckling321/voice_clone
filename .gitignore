@@ -1,0 +1,42 @@
+# ===== 引擎与模型（第三方，体积巨大，不纳入版本库）=====
+GPT-SoVITS/
+
+# ===== 数据与下载 =====
+data/
+downloads/
+
+# ===== 音频 =====
+*.wav
+*.m4a
+*.mp3
+*.flac
+*.ogg
+*.wma
+
+# ===== 压缩包 =====
+*.zip
+*.rar
+*.7z
+
+# ===== 用户文档 / 报告（非 CLI 代码）=====
+*.docx
+*.doc
+*.pptx
+*.pdf
+
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+
+# ===== 测试 / 临时产物 =====
+test_*.wav
+sample_*.wav
+*.log
+
+# ===== 系统 =====
+.DS_Store
+Thumbs.db
+~$*
