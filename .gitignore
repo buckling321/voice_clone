@@ -23,6 +23,12 @@ downloads/
 *.doc
 *.pptx
 *.pdf
+模型信息报告.*
+声音克隆训练成果.*
+声音克隆项目报告*
+预览音频.*
+scripts/make_report.py
+scripts/preview_audio.py
 
 # ===== Python =====
 __pycache__/
